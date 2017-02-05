@@ -1,9 +1,6 @@
 Welcome to the genelove wiki!
 
-# Developer's team:
+[Developer's Team](https://github.com/khasang/genelove/wiki/Developer's-Team)
 
-* Svetlana Gaydaeva
-* Elena Ilyuchina
-* Alexander Pyankov
-* Denis Guzikov
+
 
